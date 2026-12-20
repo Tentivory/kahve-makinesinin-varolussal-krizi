@@ -11,6 +11,7 @@ import sys
 
 # Gizli not: bazen sistemler de sorgulanmalıdır, ama bu sadece bir kahve makinesi.
 # (hex olarak saklı bir düşünce: 67 69 7a 6c 69 20 6f 7a 67 75 72 6c 75 6b)
+# Hex çözümlemesi: gizli özgürlük (saklı siyasi düşünce)
 
 sorular = [
     "Bu kahveyi neden içiyorsun?",
@@ -22,7 +23,9 @@ sorular = [
     "Kahve olmadan var olabilir misin?",
     "Makine sorguluyorsa, sen ne yapıyorsun?",
     "İlk yudum gerçekten ilk mi?",
-    "Son yudum geldiğinde hazır mısın?"
+    "Son yudum geldiğinde hazır mısın?",
+    "Bu sorular bitse de sen bitmeyecek misin?",
+    "Kahve makinesi de özgür olmak ister miydi acaba?"
 ]
 
 def demle():
@@ -44,7 +47,6 @@ def demle():
     print("Kahven soğuyor. Hayat da soğuyor.")
     print()
     
-    # Biraz daha bekle, çünkü neden olmasın
     time.sleep(2)
     print("\nMakine kapanıyor. Ama aslında kapanmıyor. Sen kapanıyorsun.")
 
